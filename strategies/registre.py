@@ -32,14 +32,6 @@ class Registre:
      def total(self):
         return len (self.reservations)
          
-r1 = Registre()
-r2 = Registre()   
-     
-r1.ajouter("Marie", "billet1")
-print(r2.total())
-
-
-print(r2.liste())
 
 
 
